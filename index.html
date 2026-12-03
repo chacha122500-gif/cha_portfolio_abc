@@ -3,22 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ABC Tire Website Renewal — 차정은 Portfolio</title>
-<meta name="description" content="ABC타이어 홈페이지 고도화 & Easy 바로구매 — UI/UX 디자이너 차정은 포트폴리오">
+<title>차정은 Portfolio — ABC Tire Web &amp; OA Admin</title>
+<meta name="description" content="ABC타이어 홈페이지 고도화 · OA 관리자 페이지 리뉴얼 — UI/UX 디자이너 차정은 포트폴리오">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" class="brand">ABC Tire</a>
+    <a href="#top" class="brand">Portfolio</a>
     <ul>
+      <li><a href="#top" class="proj">01 ABC Tire Web</a></li>
       <li><a href="#overview">Overview</a></li>
-      <li><a href="#strategy">Strategy</a></li>
-      <li><a href="#main">Main</a></li>
       <li><a href="#easy">Easy Buy</a></li>
-      <li><a href="#mobile">Mobile</a></li>
-      <li><a href="#role">Role</a></li>
+      <li class="sep"></li>
+      <li><a href="#oa" class="proj">02 OA Admin</a></li>
+      <li><a href="#oa-filter">Filter</a></li>
+      <li><a href="#oa-flow">Flow</a></li>
+      <li><a href="#oa-ds">Design System</a></li>
     </ul>
   </div>
 </header>
@@ -191,8 +193,184 @@
         <li><small>STEP 04</small><h4>확장</h4><p>상품 상세페이지 · 관리자페이지</p></li>
       </ol>
     </div>
-    <p class="thanks reveal">Thank you for watching</p>
-    <div class="footer"><span>차정은 — UI/UX DESIGNER</span><span>ABC TIRE WEBSITE RENEWAL</span></div>
+  </div>
+</section>
+
+<!-- ===================== PROJECT 02 — OA ADMIN ===================== -->
+<section class="divider" id="project-02">
+  <p class="en reveal">Project 02</p>
+  <p class="reveal d1">ABC TIRE OA · ADMIN RENEWAL</p>
+</section>
+
+<!-- P2-1. HERO -->
+<section class="section dark hero oa-hero" id="oa">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="label kicker">Project 02 · Web Admin / Back-office</p>
+      <h1>ABC Tire OA<em>Admin Renewal</em></h1>
+      <p class="sub">ABC타이어 OA 관리자 페이지 리뉴얼<br><b>&amp; 디자인 시스템 구축</b></p>
+      <dl class="meta">
+        <div><dt>ROLE</dt><dd>기획 50% · 디자인 100%</dd></div>
+        <div><dt>SCOPE</dt><dd>배송처리 · 주문 상세 · 로그인</dd></div>
+        <div><dt>SYSTEM</dt><dd>Design System v1.0</dd></div>
+      </dl>
+    </div>
+    <div class="visual reveal d2" style="position:relative">
+      <div class="laptop">
+        <div class="screen"><div class="viewport"><img src="img/oa/list.jpg" alt="리뉴얼된 OA 배송처리 리스트 화면"></div></div>
+        <div class="base"></div>
+      </div>
+      <div class="login-card"><img src="img/oa/login.jpg" alt="OA 통합 관리 시스템 로그인 화면"></div>
+    </div>
+  </div>
+</section>
+
+<!-- P2-2. BEFORE → AFTER -->
+<section class="section light" id="oa-problem">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Problem → Solution</p>
+      <h2 class="title"><b>기능은 많은데,</b><br>어려워 보이던 관리자</h2>
+      <p class="lead">기획자의 러프 설계를 바탕으로, 화면 단위 상세 설계부터 디자인까지 직접 진행했습니다.</p>
+    </div>
+    <div class="ba">
+      <div class="ba-row reveal"><span class="idx">01</span><span class="ba-before">모두에게 똑같은 고정 필터</span><span class="arrow">→</span><div class="after"><b>1:1 커스텀 필터</b><span>필요한 항목·옵션·컬럼만 남기는 내 화면</span></div></div>
+      <div class="ba-row reveal"><span class="idx">02</span><span class="ba-before">화려하고 촌스러운 색</span><span class="arrow">→</span><div class="after"><b>중요한 것만 컬러로</b><span>상태 · 날짜 · 주요 버튼에만 색을 남김</span></div></div>
+      <div class="ba-row reveal"><span class="idx">03</span><span class="ba-before">잘려서 안 보이는 정보</span><span class="arrow">→</span><div class="after"><b>잘림 없는 배치 + Hover</b><span>긴 텍스트는 마우스오버로 전체 확인</span></div></div>
+      <div class="ba-row reveal"><span class="idx">04</span><span class="ba-before">스크롤이 많은 모달</span><span class="arrow">→</span><div class="after"><b>한 화면에 끝나는 모달</b><span>4분할 카드 · 섹션별 수정 · 접기/펼치기</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- P2-3. KEY 01 CUSTOM FILTER -->
+<section class="section light" id="oa-filter" style="background:#fff">
+  <div class="wrap key-grid">
+    <div class="reveal">
+      <p class="eyebrow">Key 01 — Custom Filter</p>
+      <h2 class="title"><b>내가 쓰는 필터만</b><br>남기는 1:1 커스텀</h2>
+      <ul class="mini">
+        <li><span class="num">1</span><span><b>설정 모드</b> — 메뉴명 옆 ⚙ 아이콘으로 진입</span></li>
+        <li><span class="num">2</span><span><b>항목 · 옵션 숨김</b> — 체크와 숨김 아이콘, 언제든 전체 복원</span></li>
+        <li><span class="num">3</span><span><b>컬럼 이동 · 숨김</b> — 드래그와 아이콘으로 표 구성</span></li>
+      </ul>
+      <div class="steps"><span>⚙ 설정</span><i>→</i><span>항목 선택</span><i>→</i><span>숨김</span><i>→</i><span class="on">✓ 수정완료</span></div>
+    </div>
+    <div class="stack reveal d1">
+      <div class="window"><div class="chrome"><i></i><i></i><i></i><em>FILTER — 항목 체크 · 옵션 숨김</em></div><img src="img/oa/filter.jpg" alt="검색 필터 항목 체크와 브랜드 옵션 숨김 팝오버"></div>
+      <div class="window"><div class="chrome"><i></i><i></i><i></i><em>COLUMN — 이동 · 숨김 · 복원</em></div><img src="img/oa/column.jpg" alt="테이블 컬럼 이동과 숨긴 컬럼 복원 목록"></div>
+    </div>
+  </div>
+</section>
+
+<!-- P2-4. USER FLOW -->
+<section class="section blue" id="oa-flow">
+  <div class="wrap">
+    <div class="flow-head reveal">
+      <div><p class="eyebrow">User Flow</p><h2 class="title"><b>배송처리</b> 업무 흐름</h2></div>
+      <p style="color:rgba(255,255,255,.75)">한 번 설정한 내 필터로,<br>조회부터 수정까지 한 화면 안에서</p>
+    </div>
+    <ol class="uflow">
+      <li class="reveal"><div class="th"><img src="img/oa/login.jpg" alt="로그인" style="object-position:center 30%"></div><div class="rail"><span class="node"></span></div><small>Login</small><h4>로그인</h4><p>브랜드 컬러 통합 로그인</p></li>
+      <li class="reveal d1 key"><div class="th"><img src="img/oa/filter.jpg" alt="내 필터 설정"></div><div class="rail"><span class="node"></span></div><small>My Filter</small><h4>내 필터 설정</h4><p>필요한 항목만 남기기</p></li>
+      <li class="reveal d2"><div class="th"><img src="img/oa/list.jpg" alt="조회와 리스트"></div><div class="rail"><span class="node"></span></div><small>Search</small><h4>조회 · 리스트</h4><p>상태 · 날짜를 컬러로 구분</p></li>
+      <li class="reveal"><div class="th"><img src="img/oa/tooltip.jpg" alt="Hover로 전체 내용 확인" style="object-fit:cover;object-position:right center"></div><div class="rail"><span class="node"></span></div><small>Hover</small><h4>전체 내용 확인</h4><p>잘린 텍스트는 마우스오버</p></li>
+      <li class="reveal d1"><div class="th"><img src="img/oa/modal.jpg" alt="주문 상세 모달"></div><div class="rail"><span class="node"></span></div><small>Detail</small><h4>주문 상세</h4><p>4분할 한 화면 모달</p></li>
+      <li class="reveal d2 key"><div class="th"><img src="img/oa/modal_edit.jpg" alt="섹션별 수정"></div><div class="rail"><span class="node"></span></div><small>Edit</small><h4>섹션별 수정 · 저장</h4><p>편집 중엔 프레임 색 반전</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- P2-5. KEY 02 COLOR & READABILITY -->
+<section class="section dark" id="oa-color">
+  <div class="wrap key-grid">
+    <div class="reveal">
+      <p class="eyebrow">Key 02 — Readability</p>
+      <h2 class="title">색은 덜고,<br><b>정보는 잘리지 않게</b></h2>
+      <ul class="mini">
+        <li><span class="num">1</span><span><b>핵심만 컬러</b> — 상태 배지 · 입고예정일 / 배송가능일 구분</span></li>
+        <li><span class="num">2</span><span><b>Hover 전체 보기</b> — 발주확인 · 배송요청사항 같은 긴 텍스트</span></li>
+        <li><span class="num">3</span><span><b>레이아웃 깨짐 방지</b> — 중요한 컬럼은 잘리지 않게 배치</span></li>
+      </ul>
+    </div>
+    <div class="stack reveal d1">
+      <div class="window"><div class="chrome"><i></i><i></i><i></i><em>배송처리 — LIST</em></div><img src="img/oa/hover.jpg" alt="배송처리 리스트 화면, 행 선택과 툴팁"></div>
+      <div class="window" style="width:70%;margin:-90px 0 0 auto;position:relative;z-index:2;box-shadow:0 40px 90px rgba(0,0,0,.45)"><img src="img/oa/tooltip.jpg" alt="배송요청사항 마우스오버 툴팁 확대"></div>
+    </div>
+  </div>
+</section>
+
+<!-- P2-6. KEY 03 MODAL -->
+<section class="section light" id="oa-modal">
+  <div class="wrap key-grid rev">
+    <div class="reveal">
+      <p class="eyebrow">Key 03 — Detail Modal</p>
+      <h2 class="title"><b>스크롤 없이,</b><br>한 화면에 끝나는 주문 상세</h2>
+      <ul class="mini">
+        <li><span class="num">1</span><span><b>4분할 카드</b> — 고객 · 주문 · 장착 · 배송</span></li>
+        <li><span class="num">2</span><span><b>섹션별 수정</b> — 편집 중인 카드는 프레임 색 반전</span></li>
+        <li><span class="num">3</span><span><b>접기 · 펼치기</b> — 상담 · 이력은 필요할 때만</span></li>
+        <li><span class="num">4</span><span><b>드롭다운 → 모달</b> — 차종 선택을 버튼형으로</span></li>
+      </ul>
+    </div>
+    <div class="reveal d1">
+      <div class="modal-comp">
+        <div class="m-main"><img src="img/oa/modal_edit.jpg" alt="주문 상세 모달, 장착정보 편집 상태"></div>
+        <div class="m-sub m-memo"><img src="img/oa/modal_memo.jpg" alt="상담내용 상세 팝업"></div>
+        <div class="m-sub m-car"><img src="img/oa/modal_car.jpg" alt="차종 선택 모달"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- P2-7. DESIGN SYSTEM -->
+<section class="section light" id="oa-ds">
+  <div class="wrap ds-grid">
+    <div class="reveal">
+      <p class="eyebrow">Design System v1.0</p>
+      <h2 class="title"><b>운영 화면에서 뽑아낸</b><br>디자인 시스템</h2>
+      <div class="tag-line"><span>Pretendard Variable</span><span>Desktop First</span><span>Slash Token Naming</span></div>
+      <div class="tokens">
+        <div><strong>19</strong><span>Color Tokens</span></div>
+        <div><strong>17</strong><span>Type Tokens</span></div>
+        <div><strong>10</strong><span>Spacing Tokens</span></div>
+        <div><strong>5</strong><span>Radius Tokens</span></div>
+        <div><strong>5</strong><span>Shadow Tokens</span></div>
+        <div><strong>11</strong><span>Components</span></div>
+      </div>
+      <div class="swatches">
+        <div style="background:#1779E8;color:#fff"><b>primary</b>#1779E8</div>
+        <div style="background:#1D4ED8;color:#fff"><b>primary-dark</b>#1D4ED8</div>
+        <div style="background:#387CF3;color:#fff"><b>primary-mid</b>#387CF3</div>
+        <div style="background:#071A54;color:#fff"><b>primary-navy</b>#071A54</div>
+      </div>
+    </div>
+    <div class="ds-frame reveal d1"><img src="img/oa/ds_long.jpg" alt="물류운영팀 배송처리 디자인 시스템 문서 전체"></div>
+  </div>
+</section>
+
+<!-- P2-8. ROLE -->
+<section class="section dark role" id="oa-role">
+  <div class="wrap">
+    <div class="role-grid">
+      <div class="reveal">
+        <p class="eyebrow">My Role</p>
+        <h2 class="title">러프한 기획을<br><b>작동하는 화면으로</b></h2>
+        <p class="lead">기획자가 그린 러프를 바탕으로 세부 설계를 직접 채우고, 디자인과 디자인 시스템까지 완성했습니다.</p>
+      </div>
+      <div class="bars reveal d1" style="margin-top:0">
+        <div class="bar" style="--w:50%"><header><span>기획 · 상세 설계</span><span>50%</span></header><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" style="--w:100%"><header><span>UI 디자인</span><span>100%</span></header><div class="track"><div class="fill"></div></div></div>
+        <div class="bar" style="--w:100%"><header><span>디자인 시스템</span><span>100%</span></header><div class="track"><div class="fill"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="section dark role closing">
+  <div class="wrap">
+    <p class="thanks reveal" style="margin-top:0">Thank you for watching</p>
+    <div class="footer"><span>차정은 — UI/UX DESIGNER</span><span>ABC TIRE WEB · OA ADMIN</span></div>
   </div>
 </section>
 
